@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Sanaullah Sajjad - Computer Science Student, Backend Developer, QA Engineer"/>
+<title>Sanaullah Sajjad | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Space+Mono:wght@400;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <div class="loader-box">
+    <div class="loader-ring"></div>
+    <div class="loader-name">SS</div>
+  </div>
+</div>
+
+<!-- CUSTOM CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- ============================================================
+     NAV
+     ============================================================ -->
+<nav class="nav" id="nav">
+  <a href="#hero" class="nav-logo">Sanaullah<span>.</span></a>
+  <div class="nav-links" id="navLinks">
+    <a href="#about" class="nav-link">About</a>
+    <a href="#projects" class="nav-link">Projects</a>
+    <a href="#certificates" class="nav-link">Certs</a>
+    <a href="#internship" class="nav-link">Internship</a>
+    <a href="#skills" class="nav-link">Skills</a>
+    <a href="#future" class="nav-link">Goals</a>
+    <a href="#contact" class="nav-link">Contact</a>
+
+    <a href="https://github.com/sanaullah-sajjad" target="_blank" class="nav-github" title="GitHub">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+      GitHub
+    </a>
+
+    <a href="https://www.linkedin.com/in/sanaullah-sajjad" target="_blank" class="nav-linkedin" title="LinkedIn">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+      LinkedIn
+    </a>
+
+    <a href="cv.html" target="_blank" class="nav-cv-btn">Download CV</a>
+  </div>
+  <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</nav>
+
+<section class="hero" id="hero">
+  <div class="hero-blobs">
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+    <div class="blob blob3"></div>
+  </div>
+  <canvas id="heroCanvas"></canvas>
+
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-badge"><span class="badge-pulse"></span>Available for Opportunities</div>
+      <h1 class="hero-name">
+        <span>Sanaullah</span>
+        <span class="name-accent">Sajjad</span>
+      </h1>
+      <p class="hero-role">CS Student &nbsp;·&nbsp; Backend Developer &nbsp;·&nbsp; QA Engineer</p>
+      <p class="hero-desc">Building real-world web applications with clean architecture, tested code, and relentless curiosity. Based at COMSATS University Islamabad.</p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="cv.html" target="_blank" class="btn-secondary">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download CV
+        </a>
+        <a href="https://www.linkedin.com/in/sanaullah-sajjad" target="_blank" class="btn-linkedin">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </a>
+        <a href="https://github.com/sanaullah-sajjad" target="_blank" class="btn-github">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          GitHub
+        </a>
+      </div>
+
+      <div class="hero-tech-row">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>Java</span><span>QA</span>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-photo-frame">
+        <img id="heroPhoto" src="picture/img.jpg" alt="Sanaullah Sajjad" class="hero-photo">
+        <div class="photo-ring photo-ring1"></div>
+        <div class="photo-ring photo-ring2"></div>
+      </div>
+      <div class="float-card fc1"><span class="fc-icon">🎓</span><div><div class="fc-title">COMSATS</div><div class="fc-sub">Abbottabad Campus</div></div></div>
+      <div class="float-card fc2"><span class="fc-icon">💼</span><div><div class="fc-title">Quickgen Tech</div><div class="fc-sub">Intern · NSTP</div></div></div>
+      <div class="float-card fc3"><span class="fc-icon">🏆</span><div><div class="fc-title">3+ Certs</div><div class="fc-sub">Google · Coursera</div></div></div>
+    </div>
+  </div>
+
+  <div class="hero-scroll-hint">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span>Scroll to explore</span>
+  </div>
+</section>
+<section class="about section" id="about">
+  <div class="container">
+    <div class="sec-label">01 — About</div>
+    <div class="about-grid">
+      <div class="about-img-col">
+        <div class="about-img-wrap">
+          <img id="aboutPhoto" src="picture/img.jpg" alt="Sanaullah Sajjad" style="width:100%; height:100%; object-fit:cover; border-radius:24px;">
+          <div class="about-img-deco"></div>
+        </div>
+        <div class="about-stats-row">
+          <div class="astat"><div class="astat-n">2</div><div class="astat-l">Projects</div></div>
+          <div class="astat"><div class="astat-n">3+</div><div class="astat-l">Certs</div></div>
+          <div class="astat"><div class="astat-n">1</div><div class="astat-l">Internship</div></div>
+        </div>
+      </div>
+
+      <div class="about-text-col">
+        <h2 class="about-heading">Hi, I'm <span class="txt-accent">Sanaullah</span> 👋</h2>
+        <p>I'm a <strong>Computer Science student</strong> at COMSATS University Islamabad, Abbottabad Campus — passionate about building elegant, functional software that solves real problems.</p>
+        <p>My experience spans <strong>full-stack web development</strong> (HTML, CSS, JS, PHP), <strong>Java application development</strong>, <strong>quality assurance testing</strong>, and <strong>system architecture design</strong> — earned through real internship experience at Quickgen Technologies, NSTP Islamabad.</p>
+        <p>I'm constantly learning, currently diving deep into <strong>cybersecurity</strong> and advanced <strong>web technologies</strong>.</p>
+        <div class="about-links">
+          <a href="mailto:sanisardar2004@gmail.com" class="about-link">✉ sanisardar2004@gmail.com</a>
+          <a href="https://www.linkedin.com/in/sanaullah-sajjad" target="_blank" class="about-link linkedin-link">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            LinkedIn Profile
+          </a>
+          <a href="https://github.com/sanaullah-sajjad" target="_blank" class="about-link github-link">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            GitHub Profile
+          </a>
+          <a href="#" class="about-link">📍 Abbottabad, Pakistan</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="projects section" id="projects">
+  <div class="container">
+    <div class="sec-label">02 — Projects</div>
+    <h2 class="sec-title">What I've Built</h2>
+    <p class="sec-sub">Click any card for full details</p>
+
+    <div class="cards-grid">
+      <!-- Project 1 -->
+      <div class="pcard" onclick="openModal('proj1')">
+        <div class="proj-img-zone">
+          <img id="proj1Photo" src="picture/Background.png" alt="Sani Perfume" style="width:100%; height:100%; object-fit:cover; border-radius:14px;">
+        </div>
+        <div class="pcard-content">
+          <div class="pcard-top"><span class="pcard-num">01</span></div>
+          <h3>Sani Perfume</h3>
+          <p>Full-stack e-commerce website with PHP backend and JavaScript frontend.</p>
+          <div class="pcard-tags"><span>HTML</span><span>CSS</span><span>JS</span><span>PHP</span></div>
+          <div class="pcard-links" onclick="event.stopPropagation()">
+            <a href="https://github.com/sanaullah-sajjad/PerfumeWebsite" target="_blank" class="pcard-link gh">GitHub</a>
+            <a href="http://perfumecollection.wuaze.com/" target="_blank" class="pcard-link">🔗 Live Demo</a>
+          </div>
+          <div class="pcard-footer"><span class="pcard-type">Full-Stack Web App</span><span class="pcard-arrow">→</span></div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="pcard" onclick="openModal('proj2')">
+        <div class="proj-img-zone">
+          <img id="proj2Photo" src="images/project2.jpg" alt="Quiz App" style="width:100%; height:100%; object-fit:cover; border-radius:14px;">
+        </div>
+        <div class="pcard-content">
+          <div class="pcard-top"><span class="pcard-num">02</span></div>
+          <h3>Quiz App</h3>
+          <p>Interactive Java desktop application with OOP architecture and Swing GUI.</p>
+          <div class="pcard-tags"><span>Java</span><span>OOP</span><span>Swing</span></div>
+          <div class="pcard-links" onclick="event.stopPropagation()">
+            <a href="https://github.com/sanaullah-sajjad/quiz-app" target="_blank" class="pcard-link gh">GitHub</a>
+          </div>
+          <div class="pcard-footer"><span class="pcard-type">Java Desktop App</span><span class="pcard-arrow">→</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="certificates section" id="certificates">
+  <div class="container">
+    <div class="sec-label">03 — Certifications</div>
+    <h2 class="sec-title">Certifications</h2>
+    <p class="sec-sub">Click to see details</p>
+    <div class="cert-grid">
+      <div class="cert-card" onclick="openModal('cert1')">
+        <img id="cert1Photo" src="picture/Cybersecurty1.pdf" alt="Google Data Analytics" style="width:100%; height:100%; object-fit:cover; border-radius:10px;">
+        <div class="cert-ribbon">Google</div>
+        <div class="cert-icon-wrap">📊</div>
+        <h3>Google Data Analytics</h3>
+        <p>Professional Certificate via Coursera</p>
+        <div class="cert-bottom"><span class="cert-badge">Certified ✓</span><span class="cert-more">Details →</span></div>
+      </div>
+
+      <div class="cert-card" onclick="openModal('cert2')">
+        <img id="cert2Photo" src="picture/Data science.pdf" alt="Google Cybersecurity" style="width:100%; height:100%; object-fit:cover; border-radius:10px;">
+        <div class="cert-ribbon">Google</div>
+        <div class="cert-icon-wrap">🔐</div>
+        <h3>Google Cybersecurity</h3>
+        <p>Professional Certificate via Coursera</p>
+        <div class="cert-bottom"><span class="cert-badge">Certified ✓</span><span class="cert-more">Details →</span></div>
+      </div>
+
+      <div class="cert-card" onclick="openModal('cert3')">
+        <img id="cert3Photo" src="picture/dataanalyst3.pdf" alt="Coursera Certificates" style="width:100%; height:100%; object-fit:cover; border-radius:10px;">
+        <div class="cert-ribbon">Coursera</div>
+        <div class="cert-icon-wrap">🎓</div>
+        <h3>Multiple Certificates</h3>
+        <p>Various disciplines on Coursera</p>
+        <div class="cert-bottom"><span class="cert-badge">Certified ✓</span><span class="cert-more">Details →</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="internship section" id="internship">
+  <div class="container">
+    <div class="sec-label">04 — Experience</div>
+    <h2 class="sec-title">Internship</h2>
+    <div class="intern-card" onclick="openModal('intern1')">
+      <div class="intern-img-col">
+        <img id="internPhoto" src="picture/intership.jpeg" alt="Quickgen Technologies" style="width:100%; height:100%; object-fit:cover; border-radius:20px;">
+      </div>
+      <div class="intern-info-col">
+        <div class="intern-period">Jan 2026 – Mar 2026 &nbsp;·&nbsp; 3 Months</div>
+        <h3>Backend Dev, QA & System Architecture Intern</h3>
+        <div class="intern-company">Quickgen Technologies &nbsp;·&nbsp; NSTP, Islamabad</div>
+        <p>Worked in Pakistan's premier tech innovation hub, contributing to real software projects across backend development, quality assurance, and system architecture.</p>
+        <div class="intern-chips">
+          <span>Backend API</span><span>QA Testing</span><span>System Design</span>
+          <span>SDLC</span><span>Bug Tracking</span><span>Agile</span>
+        </div>
+        <div class="intern-cta">Click to see full details →</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="skills section" id="skills">
+  <div class="container">
+    <div class="sec-label">05 — Skills</div>
+    <h2 class="sec-title">Technical Skills</h2>
+    <div class="skills-layout">
+      <div class="skills-left">
+        <h3 class="skills-sub">Proficiency</h3>
+        <div class="sbar" data-w="90"><div class="sbar-head"><span>HTML & CSS</span><span>90%</span></div><div class="sbar-track"><div class="sbar-fill"></div></div></div>
+        <div class="sbar" data-w="80"><div class="sbar-head"><span>JavaScript</span><span>80%</span></div><div class="sbar-track"><div class="sbar-fill"></div></div></div>
+        <div class="sbar" data-w="75"><div class="sbar-head"><span>PHP Backend</span><span>75%</span></div><div class="sbar-track"><div class="sbar-fill"></div></div></div>
+        <div class="sbar" data-w="72"><div class="sbar-head"><span>Java</span><span>72%</span></div><div class="sbar-track"><div class="sbar-fill"></div></div></div>
+        <div class="sbar" data-w="85"><div class="sbar-head"><span>QA / Testing</span><span>85%</span></div><div class="sbar-track"><div class="sbar-fill"></div></div></div>
+        <div class="sbar" data-w="70"><div class="sbar-head"><span>System Architecture</span><span>70%</span></div><div class="sbar-track"><div class="sbar-fill"></div></div></div>
+      </div>
+      <div class="skills-right">
+        <h3 class="skills-sub">Tools & Tech</h3>
+        <div class="stags">
+          <span class="stag hi">HTML5</span><span class="stag hi">CSS3</span><span class="stag hi">JavaScript</span>
+          <span class="stag">PHP</span><span class="stag hi">Java</span><span class="stag">Git</span>
+          <span class="stag hi">REST API</span><span class="stag">Postman</span><span class="stag hi">QA Testing</span>
+          <span class="stag">VS Code</span><span class="stag hi">SDLC</span><span class="stag">SQL</span>
+          <span class="stag">Linux</span><span class="stag hi">OOP</span><span class="stag">Agile</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="future section" id="future">
+  <div class="container">
+    <div class="sec-label">06 — Goals</div>
+    <h2 class="sec-title">Future Learning Roadmap</h2>
+    <p class="sec-sub">My planned growth in App Development, Cybersecurity & Data Analytics</p>
+    
+    <div class="future-grid">
+      <div class="fcard" onclick="openModal('fut1')">
+        <div class="fcard-icon">📱</div>
+        <div class="fcard-track">App Development</div>
+        <h3>Mobile & Web App Dev</h3>
+        <p>React Native, Flutter, Node.js, Firebase, Advanced Frontend</p>
+        <div class="fbar" data-w="30"><div class="fbar-fill"></div></div>
+        <div class="fcard-status">In Progress</div>
+      </div>
+
+      <div class="fcard" onclick="openModal('fut2')">
+        <div class="fcard-icon">🔐</div>
+        <div class="fcard-track">Cybersecurity</div>
+        <h3>Ethical Hacking & Security</h3>
+        <p>Penetration Testing, Network Security, CEH, Bug Bounty</p>
+        <div class="fbar" data-w="40"><div class="fbar-fill"></div></div>
+        <div class="fcard-status">Learning</div>
+      </div>
+
+      <div class="fcard" onclick="openModal('fut3')">
+        <div class="fcard-icon">📊</div>
+        <div class="fcard-track">Data Analytics</div>
+        <h3>Data Analyst & Science</h3>
+        <p>Python, SQL, Power BI, Machine Learning Basics, Tableau</p>
+        <div class="fbar" data-w="25"><div class="fbar-fill"></div></div>
+        <div class="fcard-status">Planned</div>
+      </div>
+
+      <div class="fcard" onclick="openModal('fut4')">
+        <div class="fcard-icon">☁️</div>
+        <div class="fcard-track">Cloud & DevOps</div>
+        <h3>Cloud Technologies</h3>
+        <p>AWS, Docker, Kubernetes, CI/CD Pipelines</p>
+        <div class="fbar" data-w="15"><div class="fbar-fill"></div></div>
+        <div class="fcard-status">Planned</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact section" id="contact">
+  <div class="container">
+    <div class="sec-label">07 — Contact</div>
+    <div class="contact-inner">
+      <div class="contact-left">
+        <h2 class="contact-heading">Let's <span class="txt-accent">Connect</span></h2>
+        <p class="contact-sub">Open for internships, freelance projects, collaborations, or just a chat about technology. I'm always excited to connect with like-minded people.</p>
+        
+        <div class="contact-cards">
+          <a href="mailto:sanisardar2004@gmail.com" class="ccard">
+            <div class="ccard-icon">✉️</div>
+            <div>
+              <div class="ccard-label">Email</div>
+              <div class="ccard-val">sanisardar2004@gmail.com</div>
+            </div>
+          </a>
+          
+          <a href="https://www.linkedin.com/in/sanaullah-sajjad" target="_blank" class="ccard ccard-linkedin">
+            <div class="ccard-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="#0077b5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </div>
+            <div>
+              <div class="ccard-label">LinkedIn</div>
+              <div class="ccard-val" style="color:#0077b5">linkedin.com/in/sanaullah-sajjad</div>
+            </div>
+            <span class="live-badge">↗ Live</span>
+          </a>
+
+          <a href="https://github.com/sanaullah-sajjad" target="_blank" class="ccard ccard-github">
+            <div class="ccard-icon">🐙</div>
+            <div>
+              <div class="ccard-label">GitHub</div>
+              <div class="ccard-val">github.com/sanaullah-sajjad</div>
+            </div>
+            <span class="dummy-link-badge">↗ Profile</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-right">
+        <form class="contact-form" onsubmit="submitForm(event)">
+          <div class="cf-row"><input type="text" placeholder="Your Name" required class="cf-input"/></div>
+          <div class="cf-row"><input type="email" placeholder="Your Email" required class="cf-input"/></div>
+          <div class="cf-row"><textarea placeholder="Your Message" rows="5" required class="cf-input cf-textarea"></textarea></div>
+          <button type="submit" class="cf-submit">Send Message →</button>
+          <div class="cf-success" id="cfSuccess" style="display:none">✅ Message sent successfully! I'll reply soon.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo">Sanaullah Sajjad</div>
+    <div class="footer-text">CS Student · COMSATS University Islamabad · 2026</div>
+    <div class="footer-links">
+      <a href="mailto:sanisardar2004@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/sanaullah-sajjad" target="_blank">LinkedIn</a>
+      <a href="https://github.com/sanaullah-sajjad" target="_blank">GitHub</a>
+      <a href="cv.html" target="_blank">CV</a>
+    </div>
+  </div>
+</footer>
+
+
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal()">
+  <div class="modal-box" onclick="event.stopPropagation()">
+    <button class="modal-x" onclick="closeModal()">✕</button>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
